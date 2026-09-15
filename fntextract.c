@@ -23,16 +23,21 @@ void work(const char *fnt_file_name);
 int main(int argc, char *argv[])
 {
  show_intro();
- if (argc<2)
+ switch (argc)
  {
+  case 1:
   puts("You must give a target file name as the command-line argument!");
   exit(COMMAND_LINE_ARGUMENTS_ERROR);
- }
- else
- {
+  break;
+  case 2:
   puts("Working...");
   work(argv[1]);
   puts("The work has been finished");
+  break;
+  default:
+  puts("You gave too many command-line arguments");
+  exit(COMMAND_LINE_ARGUMENTS_ERROR);
+  break;
  }
  return 0;
 }
@@ -40,9 +45,9 @@ int main(int argc, char *argv[])
 void show_intro()
 {
  putchar('\n');
- puts("FNT EXTRACT 2.5.9");
+ puts("FNT EXTRACT 2.6");
  puts("Mugen font decompiler by Popov Evgeniy Alekseyevich, 2008-2026 years");
- puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE");
+ puts("This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms");
  putchar('\n');
 }
 

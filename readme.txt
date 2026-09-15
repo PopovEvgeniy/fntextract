@@ -2,7 +2,7 @@
 
                Mugen font decompiler by Popov Evgeniy Alekseyevich
 
-                               Version 2.5.9
+                               Version 2.6
 
 The program description.
 
@@ -19,7 +19,7 @@ Exit codes.
 5: Can't jump to the target offset.
 6: Can't allocate memory.
 7: The invalid format.
-8: You don't give a target file name.
+8: The command-line arguments is invalid!
 
 License.
 
@@ -78,4 +78,4 @@ Version history.
 2.5.2: A small bug has been fixed.
 2.5.3-2.5.6: The small changes.
 2.5.7-2.5.8: The file processing has improved.
-2.5.9: The small changes.
+2.5.9-2.6: The small changes.
