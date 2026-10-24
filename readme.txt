@@ -2,7 +2,7 @@
 
                Mugen font decompiler by Popov Evgeniy Alekseyevich
 
-                               Version 2.6
+                               Version 2.6.0.1
 
 The program description.
 
@@ -19,7 +19,7 @@ Exit codes.
 5: Can't jump to the target offset.
 6: Can't allocate memory.
 7: The invalid format.
-8: The command-line arguments is invalid!
+8: The command-line arguments are invalid!
 
 License.
 
@@ -47,17 +47,17 @@ Version history.
 1.0: The initial version.
 1.1-2.1.4: The stable branch builds.
 2.1.5-2.1.8: The small changes.
-2.1.9: The source code has improved. Linux support has been added.
+2.1.9: The source code has been improved. Linux support has been added.
 2.1.9.0.1: The documentation has been updated.
 2.2-2.2.3: The small changes.
 2.2.3.1: The makefile has been updated.
 2.2.4-2.2.5: The small changes.
-2.2.6-2.2.7: A small bug has been fixed.
+2.2.6-2.2.7: The small bug has been fixed.
 2.2.8-2.2.9: The small changes.
 2.2.9.1-2.2.9.2: The makefile has been updated.
 2.2.9.3: The documentation has been updated.
 2.3-2.3.2: The small changes.
-2.3.3: Visual C++ support has improved.
+2.3.3: Visual C++ support has been improved.
 2.3.3.1: The documentation has been updated.
 2.3.4: The small changes.
 2.3.4.1-2.3.4.2: The documentation has been updated.
@@ -66,16 +66,17 @@ Version history.
 2.3.7.1: The documentation has been updated.
 2.3.8: The small changes.
 2.3.8.1: The documentation has been updated.
-2.3.9: The decompilation process has improved.
+2.3.9: The decompilation process has been improved.
 2.4: The small changes.
-2.4.1: The code portability has improved.
+2.4.1: The code portability has been improved.
 2.4.2-2.4.3: The small changes.
-2.4.4: The decompilation process has improved.
+2.4.4: The decompilation process has been improved.
 2.4.5-2.4.8: The small changes.
-2.4.9: The file processing has improved.
-2.5: A small bug has been fixed.
+2.4.9: The file processing has been improved.
+2.5: The small bug has been fixed.
 2.5.1: The small changes.
-2.5.2: A small bug has been fixed.
+2.5.2: The small bug has been fixed.
 2.5.3-2.5.6: The small changes.
-2.5.7-2.5.8: The file processing has improved.
+2.5.7-2.5.8: The file processing has been improved.
 2.5.9-2.6: The small changes.
+2.6.0.1: The documentation has been updated.
